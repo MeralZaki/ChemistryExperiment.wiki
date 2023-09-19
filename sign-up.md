@@ -1,0 +1,10 @@
+# what is mean
+if you don't have account in the application, you must create one via "Sign up".
+
+# steps
+1. choose if you are a student or a faculty member.
+2. enter your name in the "(Name)" field.
+3. enter your university email in the "university email" field.
+4. enter your university ID in the "ID" field.
+5. enter password consist of 10 digits in the "Password" field.
+6. click on the "sign up" button.
