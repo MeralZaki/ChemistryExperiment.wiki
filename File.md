@@ -1,7 +1,9 @@
-# OVERVIEW
+# Overview
 
-# STEPS
+# Prerequisites
 
-# EXAMPLE
+# Steps
 
-# RESULR
+# Example
+
+# Result
