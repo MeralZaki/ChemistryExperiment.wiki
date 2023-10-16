@@ -8,8 +8,8 @@ This application simulates the chemistry laboratories of um Al-Qura University, 
 
 
 > ## Table of content
-[File](https://github.com/MeralZaki/ChemistryExperiment/wiki/File)
-[HomePage](https://github.com/MeralZaki/ChemistryExperiment/wiki/HomePage)
-[Search](https://github.com/MeralZaki/ChemistryExperiment/wiki/Search)
+>[File](https://github.com/MeralZaki/ChemistryExperiment/wiki/File)
+>[HomePage](https://github.com/MeralZaki/ChemistryExperiment/wiki/HomePage)
+>[Search](https://github.com/MeralZaki/ChemistryExperiment/wiki/Search)
 
 
