@@ -9,7 +9,7 @@ Each element in the periodic table is in a small square in the table and can be 
 |-------|----------------|
 | pink  |    Noble gases |
 | Light green | Reactive nonmetals|
-| Yellow| Semimetals|
+| Yellow   | Semimetals|
 |Purple | Post-transition metals|
 | Light Gray| Unknown properties|
 |Light blue |Transition metals|
