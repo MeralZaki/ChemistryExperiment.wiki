@@ -1,1 +1,1 @@
-(miral)[mailto:meralzaki@gmail.com]
+[miral](mailto: meralzaki@gmail.com)
