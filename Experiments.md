@@ -7,5 +7,6 @@ you have entered the Experiments page.
 * To edit a previous experiment, click the "Edit" button.
 * To delete an experiment permanently, click the "Delete" button.
 >## reusult
-The result of pressing the "Work" or "Edit" button is to go to the experiment execution page, and the "Delete" button is to delete the experiment.
+The result of pressing the "Work" or "Edit" button is to go to the experiment execution page[e](link), and the "Delete" button is to delete the experiment.
 >## example 
+
