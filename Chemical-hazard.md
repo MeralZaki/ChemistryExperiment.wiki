@@ -10,3 +10,7 @@
 # Example
 
 ![Chemical hazard](https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5868734285412941482_y.jpg)
+
+|back|exit|
+|---|---|
+---|---
