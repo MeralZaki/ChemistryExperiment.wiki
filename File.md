@@ -12,8 +12,8 @@ The "File" option allows the user to perform two operations: either add **"new e
 
 ## Example
 
-
 ##  Upload experiment 
+
 You can choose one of your experiences, make any changes, save it, and then send it again.
 
 *1- Click a **File** option.
