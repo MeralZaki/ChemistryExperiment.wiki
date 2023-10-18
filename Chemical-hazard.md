@@ -9,7 +9,7 @@
 >For example, a photo of a chemical exploding can show people what a "exploding bomb" looks like and how to identify different types of chemicals. 
 # Example
 
-<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5868734285412941482_y.jpg" width="500" height="400">
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5868734285412941482_y.jpg" width="500" height="600">
 
 |back|exit|
 |---|---|
