@@ -21,4 +21,5 @@ Each element in the periodic table is in a small square in the table and can be 
 
 
 ## Example
-![Periodic table](https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5868613081435847963_y.jpg)
+
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5868613081435847963_y.jpg" width="500" height="600">
