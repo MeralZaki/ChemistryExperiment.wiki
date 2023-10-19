@@ -10,6 +10,7 @@ Update page is a page used to modify and update your content, allowing the Docto
 [Click here](https://github.com/MeralZaki/ChemistryExperiment/wiki/View) to view the View page information
 * Update: Here where the Doctors can update the information.
 
+[Back](https://github.com/MeralZaki/ChemistryExperiment/wiki)
 
 
 # Example
