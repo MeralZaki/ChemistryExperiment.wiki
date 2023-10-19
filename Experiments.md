@@ -3,15 +3,15 @@ On this page, you can start a new experiment, edit it, or delete it.
 # prerequisites
 you have entered the Experiments page.
 # steps 
-* To start a new experiment, click the "Work" button.
+* To start a new experiment, click the `Work` button.
 >* kdjfri
-* To edit a previous experiment, click the "Edit" button.
+* To edit a previous experiment, click the `Edit` button.
 >* eufie
-* To delete an experiment permanently, click the "Delete" button.
+* To delete an experiment permanently, click the `Delete` button.
 >* fjogrp
-# reusult
-The result of pressing the "Work" or "Edit" button is to go to the experiment execution page[e](link), and the "Delete" button is to delete the experiment.
+# result
+The result of pressing the `Work` or `Edit` button is to go to the [experiment execution page](link), and the `Delete` button is to delete the experiment.
 # example 
-<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5868638258534136961_y.jpg" width="600" height="600">
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5868638258534136961_y.jpg" width="600" height="500">
 
 
