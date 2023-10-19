@@ -10,11 +10,11 @@
 
 |wttvy|uryt5dg|
 |---|---|
-|<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290124_m.jpg" width="100" height="100">|mn|
+|<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290124_m.jpg" width="100" height="100">| Flammable, pyrophoric, self-heating substances; water reactive |
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290126_m.jpg" width="100" height="100">|n
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290127_m.jpg" width="100" height="100">|mn
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290128_m.jpg" width="100" height="100">|m
-<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290129_m.jpg" width="100" height="100">|mn
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290129_m.jpg" width="100" height="100">| Hazardous to the environment
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290130_m.jpg" width="100" height="100">|m
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290131_m.jpg" width="100" height="100">|mn
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290132_m.jpg" width="100" height="100">|m
