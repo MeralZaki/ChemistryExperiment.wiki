@@ -4,11 +4,11 @@
 # Detailed overview
 >Here you can find instruction that can help you to identify chemical hazards.
 
->Also, you can see in the image what the hazards look like and where they are commonly found.
+>Also, you can see in the image what the hazards look like and it’s meaning.
 
 >For example, a photo of a chemical exploding can show people what a "exploding bomb" looks like and how to identify different types of chemicals. 
 
-|wttvy|uryt5dg|
+|symbols|Meaning|
 |---|---|
 |<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290124_m.jpg" width="100" height="100">| Flammable, pyrophoric, self-heating substances; water reactive |
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290126_m.jpg" width="100" height="100">| Explosives, self-reactive substances, organic peroxides
