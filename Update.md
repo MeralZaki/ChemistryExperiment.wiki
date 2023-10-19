@@ -3,7 +3,7 @@ Update page is a page used to modify and update your content, allowing the Docto
 
 # Detailed Overview
 * Search:
-[Click here]() to view the Search page information
+[Click here](https://github.com/MeralZaki/ChemistryExperiment/wiki/Search) to view the Search page information
 * File: 
 [Click here]() to view the File page information
 * View:
