@@ -1,5 +1,9 @@
 # What is 
-Start a new experiment that is not in your experiment list.
+It is start a new experiment that is not in your experiment list.
+
+## Prerequisites
+You must be **sign in** as a student or faculty member to access the homepage and start a new experience.
+
 
 ## Steps
 
@@ -10,3 +14,5 @@ Start a new experiment that is not in your experiment list.
 3- Go to experiment page and start your experiment.
 
 ## Example
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697666158.jpeg" width="500" height="500">
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697666158-2.jpg" width="300" height="500">
