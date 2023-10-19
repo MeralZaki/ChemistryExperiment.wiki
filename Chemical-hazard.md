@@ -11,14 +11,14 @@
 |wttvy|uryt5dg|
 |---|---|
 |<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290124_m.jpg" width="100" height="100">| Flammable, pyrophoric, self-heating substances; water reactive |
-<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290126_m.jpg" width="100" height="100">|n
-<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290127_m.jpg" width="100" height="100">|mn
-<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290128_m.jpg" width="100" height="100">|m
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290126_m.jpg" width="100" height="100">| Explosives, self-reactive substances, organic peroxides
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290127_m.jpg" width="100" height="100">| Corrosive, skin damage, eye damage
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290128_m.jpg" width="100" height="100">| May cause immediate health effect- skin, eye, respiratory
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290129_m.jpg" width="100" height="100">| Hazardous to the environment
-<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290130_m.jpg" width="100" height="100">|m
-<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290131_m.jpg" width="100" height="100">|mn
-<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290132_m.jpg" width="100" height="100">|m
-<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290125_m.jpg" width="100" height="100">|m
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290130_m.jpg" width="100" height="100">| Oxidising substances
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290131_m.jpg" width="100" height="100">| Aspiratory or respiratory hazard, carcinogenicity, mutagenicity
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290132_m.jpg" width="100" height="100">| Acute toxicity via oral, dermal or inhalation
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290125_m.jpg" width="100" height="100">| Compressed, liquefied or dissolved gases
 
 # Example
 
