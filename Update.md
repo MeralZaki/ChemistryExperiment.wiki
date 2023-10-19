@@ -8,7 +8,7 @@ Update page is a page used to modify and update your content, allowing the Docto
 [Click here]() to view the File page information
 * View:
 [Click here]() to view the View page information
-* Update: Here where the Doctors can Update the information.
+* Update: Here where the Doctors can update the information.
 
 
 
