@@ -2,8 +2,8 @@
 Update page is a page used to modify and update your content, allowing the Doctors to make changes easily and keep the information current and accurate.
 
 # Detailed Overview
-* Search:
-[Click here](https://github.com/MeralZaki/ChemistryExperiment/wiki/Search) to view the Search page information
+* [Search](https://github.com/MeralZaki/ChemistryExperiment/wiki/Search) to view the Search page information
+
 * File: 
 [Click here](https://github.com/MeralZaki/ChemistryExperiment/wiki/File) to view the File page information
 * View:
