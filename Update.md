@@ -2,13 +2,13 @@
 Update page is a page used to modify and update your content, allowing the Doctors to make changes easily and keep the information current and accurate.
 
 # Detailed Overview
-* ##  Search 
+* Search:
 [Click here]() to view the Search page information
-* ## File
+* File: 
 [Click here]() to view the File page information
-* ##  View
+* View:
 [Click here]() to view the View page information
-* ##  Update
+* Update: Here where the Doctors can Update the information.
 
 
 
