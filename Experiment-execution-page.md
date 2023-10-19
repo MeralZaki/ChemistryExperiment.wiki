@@ -1,1 +1,5 @@
-a
+# Summary
+This page allows you to **work** on a virtual experience or **edit** it using the tools and elements that are available here.
+
+# Detailed Overview
+Here you can use the **tools** on the right of the page, select **elements** from the top of the page, and place them in the ” **table to do experiment** “ to create a virtual experience
