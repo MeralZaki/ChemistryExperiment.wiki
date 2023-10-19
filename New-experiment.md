@@ -2,7 +2,7 @@
 It is start a new experiment that is not in your experiment list.
 
 ## Prerequisites
-You must be **sign in** as a student or faculty member to access the homepage and start a new experience.
+You must be [sign in](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign-in) as a student or faculty member to access the homepage and start a new experience.
 
 
 ## Steps
