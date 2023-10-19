@@ -8,7 +8,7 @@
 
 >For example, a photo of a chemical exploding can show people what a "exploding bomb" looks like and how to identify different types of chemicals. 
 
-|symbols|Meaning|
+|GHS symbols|Meaning|
 |---|---|
 |<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290124_m.jpg" width="100" height="100">| Flammable, pyrophoric, self-heating substances; water reactive |
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290126_m.jpg" width="100" height="100">| Explosives, self-reactive substances, organic peroxides
