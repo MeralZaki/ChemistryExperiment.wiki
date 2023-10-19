@@ -3,3 +3,6 @@ This page allows you to **work** on a virtual experience or **edit** it using th
 
 # Detailed Overview
 Here you can use the **tools** on the right of the page, select **elements** from the top of the page, and place them in the ” **table to do experiment** “ to create a virtual experience
+
+# Example
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290159_y.jpg" width="500" height="600">
