@@ -9,10 +9,16 @@ You must be [sign in](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign
 
 1- Click a File option.
 
-2- Select a "New experiment" button.
+2- Select a **"New experiment"** button.
 
 3- Go to experiment page and start your experiment.
 
+## Result 
+Begin a new experiment.
+
 ## Example
+
+**Student interface**
+
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697666158.jpeg" width="500" height="500">
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697666158-2.jpg" width="300" height="500">
