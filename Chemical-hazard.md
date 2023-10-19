@@ -5,7 +5,12 @@
 >Here you can find instruction that can help you to identify chemical hazards.
 
 >Also, you can see in the image what the hazards look like and where they are commonly found.
-<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290124_m.jpg" width="100" height="100">|mn
+
+>For example, a photo of a chemical exploding can show people what a "exploding bomb" looks like and how to identify different types of chemicals. 
+
+|wttvy|uryt5dg|
+|---|---|
+|<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290124_m.jpg" width="100" height="100">|mn|
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290126_m.jpg" width="100" height="100">|n
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290127_m.jpg" width="100" height="100">|mn
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290128_m.jpg" width="100" height="100">|m
@@ -15,7 +20,6 @@
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290132_m.jpg" width="100" height="100">|m
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290125_m.jpg" width="100" height="100">|m
 
->For example, a photo of a chemical exploding can show people what a "exploding bomb" looks like and how to identify different types of chemicals. 
 # Example
 
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5868734285412941482_y.jpg" width="500" height="600">
