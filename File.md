@@ -2,13 +2,13 @@
 The "File" option allows the user to perform two operations: either add **"new experiment"** or **"Upload experiment"**.
 
 ##  New experiment 
- start a new experiment that is not in your experiment list.
+ Start a new experiment that is not in your experiment list.
 
 1- Click a **File** option.
 
 2- Select a "**New experiment**" button.
 
-3- go to experiment page and start your experiment.
+3- Go to experiment page and start your experiment.
 
 ## Example
 
