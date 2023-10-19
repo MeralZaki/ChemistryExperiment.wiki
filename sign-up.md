@@ -1,6 +1,6 @@
 [Experiment](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiments)
-# what is mean
-if you don't have account in the application, you must create one via "Sign up".
+# How to Sign up 
+if you don't have account in the application, you must create one with "Sign up".
 
 # steps
 1. choose if you are a student or a faculty member.
@@ -9,3 +9,6 @@ if you don't have account in the application, you must create one via "Sign up".
 4. enter your university ID in the "ID" field.
 5. enter password consist of 10 digits in the "Password" field.
 6. click on the "sign up" button.
+
+# Example 
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5785074386980683775_x.jpg" width="500" height="600">
