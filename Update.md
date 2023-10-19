@@ -4,9 +4,9 @@ Update page is a page used to modify and update your content, allowing the Docto
 # Detailed Overview
 * Update: Here where the Doctors can update the information.
 
-* Add: Here to Add a new Experience.
+* Add: Here to Add a new experiment.
 
-* Experiment Solution: 
+* Experiment Solution: Here if the Doctors want to provide the solution of the experiment to the students
 
 * Delete: Here to Delete a new Experience.
 
