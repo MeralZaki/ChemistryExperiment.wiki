@@ -5,9 +5,9 @@ Update page is a page used to modify and update your content, allowing the Docto
 * Search:
 [Click here](https://github.com/MeralZaki/ChemistryExperiment/wiki/Search) to view the Search page information
 * File: 
-[Click here]() to view the File page information
+[Click here](https://github.com/MeralZaki/ChemistryExperiment/wiki/File) to view the File page information
 * View:
-[Click here]() to view the View page information
+[Click here](https://github.com/MeralZaki/ChemistryExperiment/wiki/View) to view the View page information
 * Update: Here where the Doctors can update the information.
 
 
