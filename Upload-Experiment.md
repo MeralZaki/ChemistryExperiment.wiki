@@ -6,7 +6,7 @@ You can choose one of your experiences, make any changes, save it, and then send
 You must be [sign in](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign-in) as a student or faculty member to access the homepage and start a new experience.
 
 ## Steps
-
+>## For faculty members and students 
 1- Click a File option.
 
 2- select "Edit"button.
