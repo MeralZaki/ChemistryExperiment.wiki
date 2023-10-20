@@ -24,6 +24,6 @@
 
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5868734285412941482_y.jpg" width="500" height="600">
 
-|back|exit|
+|[Back](https://github.com/MeralZaki/ChemistryExperiment/wiki/View)|[Exit](https://github.com/MeralZaki/ChemistryExperiment/wiki)|
 |---|---|
 
