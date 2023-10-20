@@ -26,9 +26,14 @@ Begin a new experiment.
 >### Student interface
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697802716.jpeg" width="500" height="500">
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697802440.jpeg" width="250" height="500">
-<img src="(https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697802440-3.jpeg) width="250" height="500">
-<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697802440.jpeg" width="250" height="500">
-<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697802440.jpeg" width="250" height="500">
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697802440-2.jpeg" width="250" height="500">
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697802440-3.jpeg" width="250" height="500">
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697802440-4.jpeg" width="250" height="500">
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697802440-5.jpeg" width="250" height="500">
+
+
+
+
 
 
 
