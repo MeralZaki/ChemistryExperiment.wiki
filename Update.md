@@ -17,5 +17,5 @@ Update page is a page used to modify and update your content, allowing the Docto
 
 <img src="https://github.com/MeralZaki/ChemistryExperiment/assets/128046570/6f653a83-ce17-4b02-8f12-87f1c3ee47e2" width="500" height="600">
 
-[Exit](https://github.com/MeralZaki/ChemistryExperiment/wiki/Sign-up-%E2%80%90-Sign-in)
+[Exit](https://github.com/MeralZaki/ChemistryExperiment/wiki)
 
