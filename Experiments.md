@@ -15,7 +15,7 @@ you have entered the Experiments page.
 
 
 # result
-The result of pressing the `Work` or `Edit` button is to go to the [experiment execution page](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiment-execution), and the `Delete` button is to delete the experiment.
+The result of pressing the `Work` or `Edit` button is to go to the [experiment execution](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiment-execution), and the `Delete` button is to delete the experiment.
 # example 
 >## The interface for faculty members
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5868638258534136961_y.jpg" width="600" height="500">
