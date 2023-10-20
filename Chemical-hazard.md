@@ -1,4 +1,4 @@
-# Summary
+# About Chemical hazard
  The goal of chemical hazard is to provide training and education on how to identify and safely handle it without accidents and injuries, Also it can be an effective and concise way to convey information about chemical hazards, as they can provide a visual representation of the hazards.
 
 # Detailed overview
@@ -22,7 +22,7 @@
 
 # Example
 
-<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5868734285412941482_y.jpg" width="500" height="600">
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5868734285412941482_y.jpg" width="500" height="500">
 
 |[Back](https://github.com/MeralZaki/ChemistryExperiment/wiki/View)|[Exit](https://github.com/MeralZaki/ChemistryExperiment/wiki)|
 |---|---|
