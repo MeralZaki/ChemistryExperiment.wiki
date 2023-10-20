@@ -3,13 +3,16 @@ On this page, you can start a new experiment, edit it, or delete it.
 # prerequisites
 you have entered the Experiments page.
 # steps 
+
 >## for faculty members
-* To send an experiment, click on `Send` button.
->## for students 
 * To delete an experiment permanently, click the `Delete` button.
+>## for students 
+* To send an experiment, click on `Send` button.
+
 >## for faculty members and students
 * To start wroking on a new experiment, click the `Work` button.
 * To edit a previous experiment, click the `Edit` button.
+
 
 # result
 The result of pressing the `Work` or `Edit` button is to go to the [experiment execution page](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiment-execution-page), and the `Delete` button is to delete the experiment.
