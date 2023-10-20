@@ -1,7 +1,7 @@
 # About File 
 The "File" option allows the user to perform two operations: either add **"new experiment"** or **"Upload experiment"**.
 
->## Detailed Overview
+## Detailed Overview
 Contents of the file option:
 
 * **New experiment**:
