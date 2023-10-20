@@ -1,8 +1,15 @@
 # File Experiment
 The "File" option allows the user to perform two operations: either add **"new experiment"** or **"Upload experiment"**.
 
-##  New experiment 
- Start a new experiment that is not in your experiment list.
+>## More detailed
+Contents of the file option:
+
+* **New experiment** 
+ Begin a new experiment that is not on your list.
+
+
+* **Upload experiment** 
+Select an experiment, make any edits.
 
 1- Click a **File** option.
 
@@ -15,7 +22,7 @@ The "File" option allows the user to perform two operations: either add **"new e
 
 ##  Upload experiment 
 
-You can choose one of your experiences, make any changes, save it, and then send it again.
+Select an experiment, make any edits.
 
 *1- Click a **File** option.
 
