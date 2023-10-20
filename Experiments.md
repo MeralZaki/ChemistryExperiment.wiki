@@ -20,6 +20,7 @@ The result of pressing the `Work` or `Edit` button is to go to the [experiment e
 >## The interface for students
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5877612876166972310_x.jpg" width="600" height="500">
 
-[Back](https://github.com/MeralZaki/ChemistryExperiment/wiki/View)
+|[Back](https://github.com/MeralZaki/ChemistryExperiment/wiki/View)|[Exit](https://github.com/MeralZaki/ChemistryExperiment/wiki)|
+|---|---|
 
 
