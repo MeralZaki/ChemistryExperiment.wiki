@@ -24,5 +24,5 @@ Each element in the periodic table is in a small square in the table and can be 
 
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5868613081435847963_y.jpg" width="500" height="600">
 
-|Back|Exit|
+|[Back](https://github.com/MeralZaki/ChemistryExperiment/wiki/View)|[Exit](https://github.com/MeralZaki/ChemistryExperiment/wiki)|
 |---|---|
