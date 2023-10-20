@@ -9,7 +9,7 @@ Contents of the file option:
 
 
 * **Upload experiment** 
-
+Select an experience, make any necessary edits, save it, and then send it once again.
 
 
 [Back](https://github.com/MeralZaki/ChemistryExperiment/wiki)
