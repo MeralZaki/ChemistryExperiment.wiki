@@ -20,4 +20,4 @@ You want to search about an experiment named "Water Experiment".
 3. Enter "Next". The Experiment will show up at the screen.
 
 
-[Go Back](https://github.com/MeralZaki/ChemistryExperiment/wiki)
+[Exit](https://github.com/MeralZaki/ChemistryExperiment/wiki)
