@@ -22,4 +22,14 @@ You must be [sign in](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign
 ## Result 
 Begin a new experiment.
 
-## Example
+## Example 
+>### Student interface
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697802716.jpeg" width="500" height="500">
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697802440.jpeg" width="250" height="500">
+<img src="(https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697802440-3.jpeg) width="250" height="500">
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697802440.jpeg" width="250" height="500">
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697802440.jpeg" width="250" height="500">
+
+
+
+
