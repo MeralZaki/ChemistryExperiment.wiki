@@ -4,12 +4,25 @@ The "File" option allows the user to perform two operations: either add **"new e
 >## Detailed Overview
 Contents of the file option:
 
-* **New experiment** 
+* **New experiment**:
  Begin a new experiment that is not on your list.
 
 
-* **Upload experiment** 
-Select an experience, make any necessary edits, save it, and then send it once again.
+* **Upload experiment**: 
+Select an experience, make any necessary **edits**, save it, and then send it once again.
+
+
+
+
+## Example
+>### New experiment
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697666158.jpeg" width="500" height="500">
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697758565.jpeg" width="500" height="500">
+
+***
+>### Upload experiment
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697802716.jpeg" width="500" height="500">
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697844639.jpeg" width="500" height="500">
 
 
 [Back](https://github.com/MeralZaki/ChemistryExperiment/wiki)
