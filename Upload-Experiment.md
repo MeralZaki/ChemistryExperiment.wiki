@@ -45,7 +45,12 @@ Update the experiment.
 
 ## Example 
 
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697841616.jpeg" width="300" height="500">
 
+# 
+# 
+# 
+# 
 >## Another way for student
 
 1- Click a **upload** button.
@@ -62,7 +67,7 @@ Update the experiment.
 Update the experiment.
 
 ## Example 
-
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697841650.jpeg" width="300" height="500">
 
 
 
