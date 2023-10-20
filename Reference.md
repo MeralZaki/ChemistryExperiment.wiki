@@ -9,3 +9,5 @@ This app simulates chemistry labs at Umm Al-Qura University. It lets students do
 
 [Troubleshooting tips](https://github.com/MeralZaki/ChemistryExperiment/wiki/Troubleshooting-tips) page.
 
+[watch the video](https://youtu.be/QecxuowyaYU?si=KxSWIgQCd0rBYWhS)
+https://youtu.be/QecxuowyaYU?si=KxSWIgQCd0rBYWhS
