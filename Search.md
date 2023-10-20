@@ -17,7 +17,7 @@ You want to search about an experiment named "Water Experiment".
 
 1. Click on the search box.
 2. Write "Water Experiment".
-3. Enter "Next". The Experiment will show up at the screen.
+3. Enter "Next". The Experiment will appear  at the screen.
 
 
 [Back](https://github.com/MeralZaki/ChemistryExperiment/wiki)
