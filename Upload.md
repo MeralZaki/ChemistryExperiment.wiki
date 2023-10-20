@@ -1,4 +1,4 @@
-# About Upload Experiment
+# About Upload 
 
  choose one of your experiences, make any changes, save it, and then send it again.
 
@@ -24,10 +24,11 @@ Update the experiment.
 ## Example 
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697841658.jpeg" width="300" height="500">
 
-# 
- # 
-# 
-# 
+
+***
+
+
+
 >## For student 
 
 1- Click a File option.
@@ -47,10 +48,10 @@ Update the experiment.
 
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697841616.jpeg" width="300" height="500">
 
-# 
-# 
-# 
-# 
+
+***
+
+
 >## Another way for student
 
 1- Click a **upload** button.
