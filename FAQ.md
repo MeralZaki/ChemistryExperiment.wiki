@@ -1,4 +1,4 @@
-# Summary  
+# About FAQ  
 Here you will find a compilation of frequently asked questions that you may encounter.
 
 
