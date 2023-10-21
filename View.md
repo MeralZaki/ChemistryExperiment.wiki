@@ -1,5 +1,5 @@
 # About view
-
+ The view page allows you to move between the following four pages 
 # Detailed Overview
 * [Experiments](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiments): If the faculty members or the student want to enter the "Experiments" page.
 
