@@ -17,5 +17,5 @@ Update page is a page used to modify and update your content, allowing the facul
 
 <img src="https://github.com/MeralZaki/ChemistryExperiment/assets/128046570/6f653a83-ce17-4b02-8f12-87f1c3ee47e2" width="500" height="600">
 
-[Exit](https://github.com/MeralZaki/ChemistryExperiment/wiki)
+[**Exit**](https://github.com/MeralZaki/ChemistryExperiment/wiki)
 
