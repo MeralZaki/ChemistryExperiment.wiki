@@ -1,4 +1,4 @@
-# What is 
+# About New experiment
 It is start a new experiment that is not in your experiment list.
 
 ## Prerequisites
