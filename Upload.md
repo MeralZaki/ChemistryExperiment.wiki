@@ -16,6 +16,8 @@ You must be [sign in](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign
 
 4- Make the adjustments you want and save it.
 
+5- Click a `Exit`
+
 
 
 ## Result 
@@ -23,7 +25,8 @@ Update the experiment.
 
 
 ## Example 
-<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/Colorful%20Illustration%20Health%20Tips%20Infographics-2_page-0001.jpeg" width="340" height="500">
+>### Faculty members interface
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/faculty%20edit_page-0001.jpg" width="300" height="500">
 
 
 
@@ -50,8 +53,9 @@ Update the experiment.
 Update the experiment.
 
 ## Example 
+>### 
 
-<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697849391.jpeg" width="400" height="500">
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/Student%20edit_page-0001.jpg" width="300" height="500">
 
 
 
