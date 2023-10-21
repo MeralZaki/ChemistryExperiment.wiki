@@ -32,7 +32,6 @@ Begin a new experiment.
  
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/facultu%20new_page-0001.jpg" width="300" height="500">
 
-
+[Exit](https://github.com/MeralZaki/ChemistryExperiment/wiki)
 [Back to file](https://github.com/MeralZaki/ChemistryExperiment/wiki/File)|[Back to update](https://github.com/MeralZaki/ChemistryExperiment/wiki/Update)
 ---|---
-[Exit](https://github.com/MeralZaki/ChemistryExperiment/wiki)
