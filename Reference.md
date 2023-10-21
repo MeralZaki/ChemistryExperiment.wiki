@@ -40,8 +40,7 @@ Contents of the periodic table and its information, Back, Exit.
 * [Chemical-hazard](https://github.com/MeralZaki/ChemistryExperiment/wiki/Chemical-hazard) page:
 Chemical hazard Symbols and their names,  Back, Exit.
 * [Experiment Execution](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiment-execution) page: 
-
-المحتويات
+Element, tools, and table to do experiment.
 * [Update](https://github.com/MeralZaki/ChemistryExperiment/wiki/Update) page:
 Update, Add, Experiment solution, Delete, Exit.
 
