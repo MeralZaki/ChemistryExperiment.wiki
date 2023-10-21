@@ -47,7 +47,8 @@ Update the experiment.
 
 ## Example 
 
-<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697841616.jpeg" width="300" height="500">
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo1697849391.jpeg" width="400" height="500">
+
 
 
 ***
