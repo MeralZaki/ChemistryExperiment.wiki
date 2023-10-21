@@ -4,7 +4,8 @@ Search box: A box for finding content. This enhances user experience by retrievi
 # Prerequisites
 You have sign-in or sign up the program.
 
-Steps
+## Steps
+>### For Faculty member and Student
 1. Click on the search box.
 2. Write the thing you want to search for.
 3. Enter "Next".
@@ -13,11 +14,13 @@ Steps
 The search results will be displayed on the screen.
 
 # Example
-You want to search about an experiment named "Water Experiment".
+>### Faculty member interface
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/faculty%20search_page-0001.jpg" width="300" height="500">
 
-1. Click on the search box.
-2. Write "Water Experiment".
-3. Enter "Next". The Experiment will appear  at the screen.
+***
+>### Student interface
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/studenr%20search_page-0001.jpg" width="300" height="500">
+
 
 
 [Back](https://github.com/MeralZaki/ChemistryExperiment/wiki)
