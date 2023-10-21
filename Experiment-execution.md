@@ -8,7 +8,7 @@ Here you can use the **tools** on the right of the page, select **elements** fro
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290159_y.jpg" width="500" height="500">
 
 
-[Back to new experiment](https://github.com/MeralZaki/ChemistryExperiment/wiki/New-experiment)|[Back to experiments](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiments)
----|---
+[Back to new experiment](https://github.com/MeralZaki/ChemistryExperiment/wiki/New-experiment)|[Back to experiments](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiments)|[Exit](https://github.com/MeralZaki/ChemistryExperiment/wiki/Home)
+---|---|---
 
-[**Exit**](https://github.com/MeralZaki/ChemistryExperiment/wiki/Home)
+
