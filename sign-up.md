@@ -1,5 +1,5 @@
-[Experiment](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiments)
-# How to Sign up 
+
+# About Sign up 
 if you don't have account in the application, you must create one with "Sign up".
 
 # Prerequisites
