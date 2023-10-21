@@ -13,6 +13,17 @@ Here where you can find the common [Error messages](https://github.com/MeralZaki
 
 Here where toy can find the common [FAQ](https://github.com/MeralZaki/ChemistryExperiment/wiki/FAQ)
 
+> Commands
+
+Here are a set of instructions you can follow to execute a specific task:
+* Add an experiment (For student):  
+1. [sign-in](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign-in) or [sign-up](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign-up) then Home page will appear.
+2. Choose [Update](https://github.com/MeralZaki/ChemistryExperiment/wiki/Update) bottom.
+3. Click on 'Add' bottom.
+* Add an experiment (For faculty member): 
+1. [sign-in](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign-in) or [sign-up](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign-up) then Home page will appear.
+2. Choose [Upload](https://github.com/MeralZaki/ChemistryExperiment/wiki/Upload) bottom. 
+3. Click on 'Send' bottom.
 > Interface
 
 Here is the interface of the pages:
@@ -30,7 +41,7 @@ File: [New-experiment](https://github.com/MeralZaki/ChemistryExperiment/wiki/New
 File: [New-experiment](https://github.com/MeralZaki/ChemistryExperiment/wiki/New-experiment), Edit.
 * [View](https://github.com/MeralZaki/ChemistryExperiment/wiki/View) page:
 [Experiments](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiments), [Safety&Security](https://github.com/MeralZaki/ChemistryExperiment/wiki/Safety&Security), [Chemical-hazard](https://github.com/MeralZaki/ChemistryExperiment/wiki/Chemical-hazard), [Periodic-table](https://github.com/MeralZaki/ChemistryExperiment/wiki/Periodic-table), Exit.
-* [Experiments](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiments) page:
+* [Experiments](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiments) page (For Student):
 Name of the experiment, Work, Edit, Delete, File, Back, Exit.
 File: [New-experiment](https://github.com/MeralZaki/ChemistryExperiment/wiki/New-experiment).
 * [Safety&Security](https://github.com/MeralZaki/ChemistryExperiment/wiki/Safety&Security) page:
@@ -43,6 +54,10 @@ Chemical hazard Symbols and their names,  Back, Exit.
 Element, tools, and table to do experiment.
 * [Update](https://github.com/MeralZaki/ChemistryExperiment/wiki/Update) page:
 Update, Add, Experiment solution, Delete, Exit.
+* [Upload](https://github.com/MeralZaki/ChemistryExperiment/wiki/Upload) page:
+Name of the experiment, Edit, Send, Exit.
+* [Experiments](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiments) page (For Faculty member):
+Name of the experiment, Work, Back, Exit.
 
 > Glossary 
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5879528951272029765_y.jpg" width="700" height="600">
