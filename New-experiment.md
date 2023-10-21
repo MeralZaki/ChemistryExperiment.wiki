@@ -11,7 +11,7 @@ You must be [sign in](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign
 
 2- Select a **"New experiment"** button.
 
-3- Go to experiment page and start your experiment.
+3- Go to [experiment execution](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiment-execution) page and start your experiment.
 
 ## Result 
 Begin a new experiment.
