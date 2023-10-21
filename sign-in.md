@@ -1,4 +1,4 @@
-# How to Sign in
+# About Sign in
 to sign in  to your account, enter your university ID, and account password, then click "sign in" button.
 
 # Prerequisites
