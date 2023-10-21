@@ -4,7 +4,7 @@ Update page is a page used to modify and update your content, allowing the facul
 # Detailed Overview
 * Update: Here where the faculty members can update the information.
 
-* Add: Here to Add a new experiment.
+* Add: Here to Add a [New experiment](https://github.com/MeralZaki/ChemistryExperiment/wiki/New-experiment)
 
 * Experiment Solution: Here if the faculty members want to provide the solution of the experiment to the students
 
