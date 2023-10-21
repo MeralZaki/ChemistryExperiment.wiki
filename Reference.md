@@ -38,8 +38,8 @@ Safety&Security instructions, Back, Exit.
 * [Periodic-table](https://github.com/MeralZaki/ChemistryExperiment/wiki/Periodic-table) page:
 Contents of the periodic table and its information, Back, Exit.
 * [Chemical-hazard](https://github.com/MeralZaki/ChemistryExperiment/wiki/Chemical-hazard) page:
-Contents of the p
-* [صفحة التجربة]
+Chemical hazard Symbols and their names,  Back, Exit.
+* [Experiment-Excution](# Experiment Excution)
 المحتويات
 * [Update](https://github.com/MeralZaki/ChemistryExperiment/wiki/Update) page:
 Update, Add, Experiment solution, Delete, Exit.
