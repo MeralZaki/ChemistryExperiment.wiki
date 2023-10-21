@@ -13,7 +13,7 @@ You have open the app.
 # example  
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5785074386980683772_x.jpg" width="500" height="600">
 
-[Back](https://github.com/MeralZaki/ChemistryExperiment/wiki/Sign-up-%E2%80%90-Sign-in)
+[Back](https://github.com/MeralZaki/ChemistryExperiment/wiki)
 
                                                                                  
 
