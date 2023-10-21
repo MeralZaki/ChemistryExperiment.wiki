@@ -19,11 +19,11 @@ Here are a set of instructions you can follow to execute a specific task:
 * Add an experiment (**For faculty member**):  
 1. [sign-in](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign-in) or [sign-up](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign-up) then Home page will appear.
 2. Choose [Update](https://github.com/MeralZaki/ChemistryExperiment/wiki/Update) bottom.
-3. Click on 'Add' bottom.
+3. Click on `Add` bottom.
 * Add an experiment (**For Student**): 
 1. [sign-in](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign-in) or [sign-up](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign-up) then Home page will appear.
 2. Choose [New experiment](https://github.com/MeralZaki/ChemistryExperiment/wiki/New-experiment) bottom. 
-3. Click on 'Send' bottom.
+3. Click on `Send` bottom.
 > ### Interface
 
 Here is the interface of the pages:
