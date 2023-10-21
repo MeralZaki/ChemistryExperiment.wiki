@@ -26,5 +26,5 @@ This application simulates the chemistry laboratories of um Al-Qura University, 
 1. [Experiment Execution](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiment-execution)
 1. [Reference](https://github.com/MeralZaki/ChemistryExperiment/wiki/Reference)
 1. [Error Messages](https://github.com/MeralZaki/ChemistryExperiment/wiki/Error-messages)
-1. [Trouble Shooting Tips](https://github.com/MeralZaki/ChemistryExperiment/wiki/Troubleshooting-tips)
+1. [FAQ](https://github.com/MeralZaki/ChemistryExperiment/wiki/FAQ)
 
