@@ -7,7 +7,7 @@ You have open the app.
 # steps 
 1. enter your university ID in the `ID` field.
 2. enter your password account in the `Password` field.
-3. click on `sign in`. The [Home](https://github.com/MeralZaki/ChemistryExperiment/wiki/Search/_edit) will appear at the screen.
+3. click on `sign in`. The [Home](https://github.com/MeralZaki/ChemistryExperiment/wiki) will appear at the screen.
 
  
 # example  
