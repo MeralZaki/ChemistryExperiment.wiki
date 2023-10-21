@@ -11,7 +11,7 @@ Here where you can find the common [Error messages](https://github.com/MeralZaki
 
 > FAQ
 
-Here where toy can find the common [FAQ](https://github.com/MeralZaki/ChemistryExperiment/wiki/FAQ)
+Here where you can find the common [FAQ](https://github.com/MeralZaki/ChemistryExperiment/wiki/FAQ)
 
 > Commands
 
