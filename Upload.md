@@ -10,7 +10,7 @@ You must be [sign in](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign
  
 1- Click a `File` option.
 
-2- select `Edit` button.
+2- Select `Edit` button.
 
 3- Choose the experiment you want to make change to.
 
