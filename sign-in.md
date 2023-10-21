@@ -1,16 +1,16 @@
 # About Sign in
-to sign in  to your account, enter your university ID, and account password, then click "sign in" button.
+To sign in  to your account, enter your university ID, and account password, then click "sign in" button.
 
 # Prerequisites
 You have open the app.
 
-# steps 
-1. enter your university ID in the `ID` field.
-2. enter your password account in the `Password` field.
-3. click on `sign in`. The [Home](https://github.com/MeralZaki/ChemistryExperiment/wiki) will appear at the screen.
+# Steps 
+1. Enter your university ID in the `ID` field.
+2. Enter your password account in the `Password` field.
+3. Click on `sign in`. The [Home](https://github.com/MeralZaki/ChemistryExperiment/wiki) will appear at the screen.
 
  
-# example  
+# Example  
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5785074386980683772_x.jpg" width="500" height="600">
 
 [Back](https://github.com/MeralZaki/ChemistryExperiment/wiki)
