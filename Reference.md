@@ -1,30 +1,30 @@
 # About Reference
 This app simulates chemistry labs at Umm Al-Qura University. It lets students do experiments that are hard or dangerous to do in real labs.
 
-> Necessary information:
+> ### Necessary information:
 * The email of the user must follow the 'Tutorial video' in the bottom of the page.
 * The password must follow the 'Tutorial video' in the bottom of the page.
 
-> Error messages
+> ### Error messages
 
 Here where you can find the common [Error messages](https://github.com/MeralZaki/ChemistryExperiment/wiki/Error-messages)
 
-> FAQ
+> ### FAQ
 
 Here where you can find the common [FAQ](https://github.com/MeralZaki/ChemistryExperiment/wiki/FAQ)
 
-> Commands
+> ### Commands
 
 Here are a set of instructions you can follow to execute a specific task:
-* Add an experiment (For faculty member):  
+* Add an experiment (**For faculty member**):  
 1. [sign-in](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign-in) or [sign-up](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign-up) then Home page will appear.
 2. Choose [Update](https://github.com/MeralZaki/ChemistryExperiment/wiki/Update) bottom.
 3. Click on 'Add' bottom.
-* Add an experiment (For Student): 
+* Add an experiment (**For Student**): 
 1. [sign-in](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign-in) or [sign-up](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign-up) then Home page will appear.
-2. Choose [New experiment](https://github.com/MeralZaki/ChemistryExperiment/wiki/Upload) bottom. 
+2. Choose [New experiment](https://github.com/MeralZaki/ChemistryExperiment/wiki/New-experiment) bottom. 
 3. Click on 'Send' bottom.
-> Interface
+> ### Interface
 
 Here is the interface of the pages:
 * [Sign-up](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign-up) page: 
@@ -59,11 +59,13 @@ Name of the experiment, Edit, Send, Exit.
 * [Experiments](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiments) page (For Students):
 Name of the experiment, Work, Back, Exit.
 
-> Glossary 
+> ### Glossary 
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5879528951272029765_y.jpg" width="700" height="600">
 
+***
 
-> Tutorial
+
+> ### Tutorial
  
 For a tutorial on how to use the program, click the following link
 [Tutorial video!](https://youtu.be/QecxuowyaYU?si=KxSWIgQCd0rBYWhS)
