@@ -8,13 +8,13 @@ You must be [sign in](https://github.com/MeralZaki/ChemistryExperiment/wiki/sign
 ## Steps
 >### For Faculty member and Student
 
-1- Click a File option.
+1- Click a `File` option.
 
-2- Select a **"New experiment"** button.
+2- Select a `New experiment` button.
 
 3- Go to [experiment execution](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiment-execution) page and start your experiment.
 
-4-Click **Exit** to back to main page.
+4-Click `Exit` to back to main page.
 
 ## Result 
 Begin a new experiment.
