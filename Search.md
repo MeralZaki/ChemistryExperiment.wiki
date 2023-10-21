@@ -21,6 +21,4 @@ The search results will be displayed on the screen.
 >### Student interface
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/studenr%20search_page-0001.jpg" width="300" height="500">
 
-
-
 [Back](https://github.com/MeralZaki/ChemistryExperiment/wiki)
