@@ -35,3 +35,4 @@ Begin a new experiment.
 
 [Back to file](https://github.com/MeralZaki/ChemistryExperiment/wiki/File)|[Back to update](https://github.com/MeralZaki/ChemistryExperiment/wiki/Update)
 ---|---
+[Exit](https://github.com/MeralZaki/ChemistryExperiment/wiki)
