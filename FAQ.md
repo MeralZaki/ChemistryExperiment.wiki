@@ -19,7 +19,5 @@ Students can make an edit to their experiments and send it.
 Faculty members can make an edit to their experiments , send it, and delete it.
 
 
-
-
 [Back](https://github.com/MeralZaki/ChemistryExperiment/wiki/Reference)|[Exit](https://github.com/MeralZaki/ChemistryExperiment/wiki/Home)
 ---|---
