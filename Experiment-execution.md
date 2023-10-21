@@ -1,4 +1,4 @@
-# Summary
+# About Experiment execution
 This page allows you to **work** on a virtual experience or **edit** it using the tools and elements that are available here.
 
 # Detailed Overview
