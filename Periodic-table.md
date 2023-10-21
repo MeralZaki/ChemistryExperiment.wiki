@@ -1,4 +1,5 @@
-# Summary
+# About Periodic table
+
 The periodic table is a table of all known chemical elements, arranged by atomic number. It groups elements with similar properties together, and provides information about each element, such as its name, symbol, and atomic mass
 
 ## Detailed overview
