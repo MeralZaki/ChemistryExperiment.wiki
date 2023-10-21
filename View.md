@@ -13,4 +13,4 @@
 
 
 
-[Exit](https://github.com/MeralZaki/ChemistryExperiment/wiki)
+[**Exit**](https://github.com/MeralZaki/ChemistryExperiment/wiki)
