@@ -68,3 +68,4 @@ Name of the experiment, Work, Back, Exit.
 For a tutorial on how to use the program, click the following link
 [Tutorial video!](https://youtu.be/QecxuowyaYU?si=KxSWIgQCd0rBYWhS)
 
+[Back](https://github.com/MeralZaki/ChemistryExperiment/wiki)
