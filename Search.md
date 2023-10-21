@@ -6,9 +6,9 @@ You have sign-in or sign up the program.
 
 ## Steps
 >### For Faculty member and Student
-1. Click on the search box.
+1. Click on the `Search` box.
 2. Write the thing you want to search for.
-3. Enter "Next".
+3. Enter `Next`.
 
 # Result
 The search results will be displayed on the screen.
