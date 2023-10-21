@@ -1,4 +1,5 @@
-# Summary 
+# About Update
+ 
 Update page is a page used to modify and update your content, allowing the faculty members to make changes easily and keep the information current and accurate.
 
 # Detailed Overview
