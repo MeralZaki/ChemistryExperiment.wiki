@@ -7,7 +7,8 @@ Here you can use the **tools** on the right of the page, select **elements** fro
 # Example
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5875361076353290159_y.jpg" width="500" height="500">
 
-[**Exit**](https://github.com/MeralZaki/ChemistryExperiment/wiki/Home)
+
 [Back to new experiment](https://github.com/MeralZaki/ChemistryExperiment/wiki/New-experiment)|[Back to experiments](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiments)
 ---|---
 
+[**Exit**](https://github.com/MeralZaki/ChemistryExperiment/wiki/Home)
