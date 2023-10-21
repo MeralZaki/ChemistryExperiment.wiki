@@ -86,7 +86,7 @@ Update the experiment.
 <img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/student%20upload%20_page-0001.jpg" width="300" height="500">
 
 
-[Back](https://github.com/MeralZaki/ChemistryExperiment/wiki/File)[Exit](https://github.com/MeralZaki/ChemistryExperiment/wiki)
+[Back](https://github.com/MeralZaki/ChemistryExperiment/wiki/File)  [Exit](https://github.com/MeralZaki/ChemistryExperiment/wiki)
 
 
 
