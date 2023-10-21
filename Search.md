@@ -1,4 +1,4 @@
-# Summary 
+# About Search
 Search box: A box for finding content. This enhances user experience by retrieving information quickly.
 
 # Prerequisites
