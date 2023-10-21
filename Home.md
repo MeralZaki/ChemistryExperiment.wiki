@@ -6,7 +6,7 @@ This application simulates the chemistry laboratories of um Al-Qura University, 
 
 > ## Software objectives
 * Make the experiments clear and easy to understand.
-* enable experimentation with experiments that are not readily available in realistic laboratories.
+* Enable experimentation with experiments that are not readily available in realistic laboratories.
 * Providing students with the opportunity to conduct experiments that would be too dangerous or expensive to perform in a real lab.
 
 
