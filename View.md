@@ -9,7 +9,8 @@
 
 * [Periodic Table](https://github.com/MeralZaki/ChemistryExperiment/wiki/Periodic-table): If the faculty members or the student want to enter the "Periodic Table" page.
 # Example
-<img width="387" alt="Screenshot 1445-04-06 at 1 58 33 AM" src="https://github.com/MeralZaki/ChemistryExperiment/assets/128046570/13689002-4df7-4b77-a6a1-5ccb3a3cc497">
+
+<img src="https://github.com/MeralZaki/ChemistryExperiment/assets/128046570/13689002-4df7-4b77-a6a1-5ccb3a3cc497" width="500" height="600">
 
 
 
