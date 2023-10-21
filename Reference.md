@@ -2,7 +2,7 @@
 This app simulates chemistry labs at Umm Al-Qura University. It lets students do experiments that are hard or dangerous to do in real labs.
 
 
-
+<img src="https://github.com/MeralZaki/ChemistryExperiment/blob/main/photo_5879528951272029764_y.jpg" width="800" height="500">
 
 
 [Error messages](https://github.com/MeralZaki/ChemistryExperiment/wiki/Error-messages) page.
