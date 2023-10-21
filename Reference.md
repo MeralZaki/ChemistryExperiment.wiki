@@ -41,7 +41,7 @@ File: [New-experiment](https://github.com/MeralZaki/ChemistryExperiment/wiki/New
 File: [New-experiment](https://github.com/MeralZaki/ChemistryExperiment/wiki/New-experiment), Edit.
 * [View](https://github.com/MeralZaki/ChemistryExperiment/wiki/View) page:
 [Experiments](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiments), [Safety&Security](https://github.com/MeralZaki/ChemistryExperiment/wiki/Safety&Security), [Chemical-hazard](https://github.com/MeralZaki/ChemistryExperiment/wiki/Chemical-hazard), [Periodic-table](https://github.com/MeralZaki/ChemistryExperiment/wiki/Periodic-table), Exit.
-* [Experiments](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiments) page (For Student):
+* [Experiments](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiments) page (For Faculty members):
 Name of the experiment, Work, Edit, Delete, File, Back, Exit.
 File: [New-experiment](https://github.com/MeralZaki/ChemistryExperiment/wiki/New-experiment).
 * [Safety&Security](https://github.com/MeralZaki/ChemistryExperiment/wiki/Safety&Security) page:
@@ -51,12 +51,12 @@ Contents of the periodic table and its information, Back, Exit.
 * [Chemical-hazard](https://github.com/MeralZaki/ChemistryExperiment/wiki/Chemical-hazard) page:
 Chemical hazard Symbols and their names,  Back, Exit.
 * [Experiment Execution](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiment-execution) page: 
-Element, tools, and table to do experiment.
+Element, tools, and table to do experiment, Exit.
 * [Update](https://github.com/MeralZaki/ChemistryExperiment/wiki/Update) page:
 Update, Add, Experiment solution, Delete, Exit.
 * [Upload](https://github.com/MeralZaki/ChemistryExperiment/wiki/Upload) page:
 Name of the experiment, Edit, Send, Exit.
-* [Experiments](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiments) page (For Faculty member):
+* [Experiments](https://github.com/MeralZaki/ChemistryExperiment/wiki/Experiments) page (For Students):
 Name of the experiment, Work, Back, Exit.
 
 > Glossary 
