@@ -1,4 +1,4 @@
-# Summary 
+# About Experiments
 On this page, you can start a new experiment, edit it, or delete it.
 # prerequisites
 you have entered the Experiments page.
